@@ -1,5 +1,7 @@
 // For loops
 
+// const { createElement } = require("react");
+
 // for(let i  =  0; i <= 10; i++) {
 //     console.log(i)
 // }
@@ -45,8 +47,31 @@
 
 
 
-let count = 1;
-while(count = 10) {
-    console.log(count);
-    count++
+// let count = 1;
+// while(count = 10) {
+//     console.log(count);
+//     count++
+// }
+
+
+// const arr = ['Mango', 'Apple', 'Banana', 'Orange'];
+// let ul = document.createElement('ul');
+// for (fruit of arr) {
+//     let li = document.createElement('li');
+//     li.innerText = fruit;
+//     ul.appendChild(li)
+// }
+// document.body.appendChild(ul);
+
+// const div = document.createElement("div");
+// div.innerText = "New Element";
+// document.body.appendChild(div);
+
+var data = 5; 
+
+function value(){
+    // var data = 10;
+    console.log(data);
 }
+
+value()
