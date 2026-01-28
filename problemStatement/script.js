@@ -121,8 +121,33 @@
 // let add = (num1, num2) => num1 + num2;
 // console.log(add(10,20)) 
 
-function rollADie(numberOfSides = 6) {
-    return Math.floor(Math.random() * numberOfSides) + 1;
+// function rollADie(numberOfSides = 6) {
+//     return Math.floor(Math.random() * numberOfSides) + 1;
+// }
+
+// console.log(rollADie(3))
+
+
+// function reverseString(str){
+//     let num = str.toString();
+//     let result = "";
+//     for (let i = num.length -1; i >= 0; i--){
+//         result += num[i];
+//     }
+//     console.log(result)
+// }
+
+// reverseString(564163436) 
+
+// -------- PROBLEM 8 ------    
+
+let factorial = (num) => {
+let result = 1;
+for (let i=1; i <= num; i++){
+    result = result*i;
+}
+return result;
 }
 
-console.log(rollADie(3))
+
+console.log(factorial(5))
