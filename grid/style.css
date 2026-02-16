@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    block-size: 100vh;
+    inline-size: 100vw;
+}
+
+.container {
+    block-size: 100%;
+    inline-size: 100%;
+    padding: 2rem;
+    border: red 1px;
+    background-color: rgb(142, 129, 129);
+    display: grid;
+    row-gap: 1rem;
+}
+
+.item {
+    background-color: yellow;
+    border: 1px solid black;
+}

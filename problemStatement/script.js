@@ -1,12 +1,9 @@
 //---------- PROBLEM 1 --------
 
-
 // let hello = "Hello world";
 // console.log(hello)
 
-
 // ---------PROBLEM 2 ------
-
 
 // function sum(a,b){
 //  let sum = a + b ;
@@ -15,9 +12,7 @@
 
 // console.log(sum(10,20))
 
-
 // ------- PROBLEM 3 ------
-
 
 // function areaOfRectangle(length,width){
 
@@ -35,9 +30,7 @@
 
 // areaOfRectangle(20,-20)
 
-
 // -------- PROBLEM 4 ------
-
 
 // function evenOdd(num){
 // if(num % 2 === 0){
@@ -49,9 +42,7 @@
 
 // evenOdd(3);
 
-
 // ------ PROBLEM 5 ------
-
 
 // function smallestNumber(num1, num2, num3) {
 //     const smallest = Math.min(num1, num2, num3);
@@ -60,9 +51,7 @@
 
 // smallestNumber(1,2,3)
 
-
 // ----- PROBLEM 6 -----
-
 
 // const str = 'hi my name is arfat'
 // const arr = str.split(" ");
@@ -73,7 +62,6 @@
 //     }
 // })
 // console.log(largestChar)
-
 
 // ----- PROBLEM 7 -----
 
@@ -108,7 +96,6 @@
 // const hashArray =  Array(max_value + 1).fill(0)
 // console.log(hashArray)
 
-
 // const str = "Arfat"
 // let reversed = ""
 //     for(let i= str.length - 1 ; i>=0; i--){
@@ -117,16 +104,14 @@
 
 // console.log(reversed)
 
-
 // let add = (num1, num2) => num1 + num2;
-// console.log(add(10,20)) 
+// console.log(add(10,20))
 
 // function rollADie(numberOfSides = 6) {
 //     return Math.floor(Math.random() * numberOfSides) + 1;
 // }
 
 // console.log(rollADie(3))
-
 
 // function reverseString(str){
 //     let num = str.toString();
@@ -137,17 +122,20 @@
 //     console.log(result)
 // }
 
-// reverseString(564163436) 
+// reverseString(564163436)
 
-// -------- PROBLEM 8 ------    
+// -------- PROBLEM 8 ------
 
 let factorial = (num) => {
-let result = 1;
-for (let i=1; i <= num; i++){
-    result = result*i;
-}
-return result;
-}
+  let result = 1;
+  if (num <= 0) {
+    return "undefined for negative numbers";
+  } else {
+    for (let i = 1; i <= num; i++) {
+      result = result * i;
+    }
+  }
+  return result;
+};
 
-
-console.log(factorial(5))
+console.log(factorial(0));
